@@ -8,7 +8,7 @@
 
 ### Sobre
 
-Analista de Sistemas e Processos Logísticos na **Grazziotin S/A**, com 5 anos de atuação na empresa em sistemas corporativos, processos de centro de distribuição e banco de dados Oracle (SQL e PL/SQL). Graduado em Análise e Desenvolvimento de Sistemas pela **Faculdade IDEAU** e fundador do **[clinica.ideau.app](https://clinica.ideau.app/)**.
+Analista de Sistemas e Processos Logísticos na **Grazziotin S/A**, com 5 anos de atuação na empresa em sistemas corporativos, processos de centro de distribuição e banco de dados Oracle (SQL e PL/SQL). Graduado em Análise e Desenvolvimento de Sistemas pela **Faculdade IDEAU**.
 
 Meu foco está na interseção entre sistemas de negócio, dados e inteligência artificial aplicada: construir software útil em produção, conectar agentes de IA a dados e APIs reais e estruturar fluxos de automação com validação técnica.
 
@@ -51,4 +51,4 @@ Sistema de estoque e ordens de serviço para assistência técnica com integrida
 
 ---
 
-<sub>Passo Fundo, RS · <a href="https://clinica.ideau.app/">clinica.ideau.app</a> · <a href="mailto:frantiescoli.froner@gmail.com">frantiescoli.froner@gmail.com</a></sub>
+<sub>Passo Fundo, RS · <a href="mailto:frantiescoli.froner@gmail.com">frantiescoli.froner@gmail.com</a></sub>
