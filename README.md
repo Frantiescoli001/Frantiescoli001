@@ -21,12 +21,12 @@ Fundador e desenvolvedor do sistema web da clínica-escola de psicologia da Facu
 - **Stack:** `React 18` `TypeScript` `PHP 8` `MariaDB` `Vite` `GitHub Actions`
 - **Engenharia:** API própria com autorização no servidor e consultas preparadas (PDO), esteira de deploy automatizada sem actions de terceiros e 21 cenários de verificação automatizada (189 asserções).
 
-#### Sistema de Pedidos (Perfecto Bordados) · `Em produção` · [Canal de releases](https://github.com/Stargod001/sistema-pedidos-atualizacoes)
+#### Sistema de Pedidos (Perfecto Bordados) · `Em produção` · [Canal de releases](https://github.com/Frantiescoli001/sistema-pedidos-atualizacoes)
 Aplicação Windows em uso diário para gestão de pedidos, controle financeiro por cliente com rateio em centavos e busca em portais de licitações públicas (PNCP e Compras RS).
 - **Stack:** `Python` `CustomTkinter` `SQLite` `Cloudflare Workers` `D1` `KV` `GitHub Releases`
 - **Engenharia:** sincronização offline-first com tablet (Android e Windows) via túnel automático, painel remoto com telemetria e versão mínima obrigatória, backup comprimido na nuvem com retenção diária/mensal e atualização automática do executável.
 
-#### Mérito (Gestão Jurídica) · `Demo no ar` · [Repositório](https://github.com/Stargod001/merito-demo) · [Acessar demo](https://merito-demo.onrender.com/)
+#### Mérito (Gestão Jurídica) · `Demo no ar` · [Repositório](https://github.com/Frantiescoli001/merito-demo) · [Acessar demo](https://merito-demo.onrender.com/)
 SaaS multi-tenant para escritórios de advocacia com isolamento por escritório, autenticação JWT com papéis (`ADMIN`, `ADVOGADO`, `EQUIPE`, `CLIENTE`) e portal do cliente.
 - **Stack:** `TypeScript` `Fastify 5` `Prisma 6` `PostgreSQL` `React 18` `Tailwind CSS`
 - **Engenharia:** integrações reais com a API pública do DataJud (CNJ) e séries econômicas do Banco Central (SGS), banco de peças com etiquetas em linguagem natural, calculadora de prazos processuais (CPC), rate limiting, Helmet/CSP e valores monetários em centavos.
