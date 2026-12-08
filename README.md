@@ -51,4 +51,4 @@ Sistema de estoque e ordens de serviço para assistência técnica com integrida
 
 ---
 
-<sub>Passo Fundo, RS · <a href="mailto:frantiescoli.froner@gmail.com">frantiescoli.froner@gmail.com</a></sub>
+<sub>Passo Fundo, RS · <a href="https://www.linkedin.com/in/frantiescoli-froner">LinkedIn</a> · <a href="mailto:frantiescoli.froner@gmail.com">frantiescoli.froner@gmail.com</a></sub>
